@@ -639,48 +639,34 @@ export default function Portfolio() {
             </h2>
           </ScrollReveal>
           <ScrollReveal delay={100}>
-            <div className="flex flex-col items-center justify-center gap-4">
-              <a className="flex items-center gap-3 bg-[#121317] text-white px-10 py-4 rounded-full font-bold transition-all duration-300 ease-out hover:-translate-y-0.5 hover:shadow-md hover:bg-zinc-800 w-full sm:w-auto justify-center" href="mailto:abidalaqwa@gmail.com">
+            <div className="flex flex-wrap justify-center items-center gap-4">
+              <a className="flex items-center justify-center gap-3 bg-[#121317] text-white px-8 py-4 rounded-full font-bold transition-all duration-300 ease-out hover:-translate-y-0.5 hover:shadow-md hover:bg-zinc-800" href="mailto:abidalaqwa@gmail.com">
                 abidalaqwa@gmail.com
                 <span className="material-symbols-outlined text-[18px]">content_copy</span>
               </a>
-              <a className="flex items-center justify-center gap-3 bg-transparent border border-gray-300 text-[#121317] px-10 py-4 rounded-full font-bold hover:bg-white/50 transition-all duration-300 ease-out hover:-translate-y-1 w-full sm:w-auto" href="https://wa.me/6282113283324" target="_blank" rel="noopener noreferrer">
+              <a className="flex items-center justify-center gap-3 bg-transparent border border-gray-300 text-[#121317] px-8 py-4 rounded-full font-bold hover:bg-white/50 transition-all duration-300 ease-out hover:-translate-y-1" href="https://wa.me/6282113283324" target="_blank" rel="noopener noreferrer">
                 <span className="material-symbols-outlined text-[18px]">chat</span>
                 WhatsApp / Chat
+              </a>
+              <a className="flex items-center justify-center gap-3 bg-transparent border border-gray-300 text-[#121317] px-8 py-4 rounded-full font-bold hover:bg-white/50 transition-all duration-300 ease-out hover:-translate-y-1" href="https://linkedin.com/in/abidalaqwa" target="_blank" rel="noopener noreferrer">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect width="4" height="12" x="2" y="9"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                LinkedIn
+              </a>
+              <a className="flex items-center justify-center gap-3 bg-transparent border border-gray-300 text-[#121317] px-8 py-4 rounded-full font-bold hover:bg-white/50 transition-all duration-300 ease-out hover:-translate-y-1" href="https://instagram.com/abidalaqwa" target="_blank" rel="noopener noreferrer">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line></svg>
+                Instagram
               </a>
             </div>
           </ScrollReveal>
         </div>
         {/* Shared Footer Component */}
         <footer className="w-full py-20 px-6 md:px-8 lg:px-20 border-t border-gray-800 bg-black text-white">
-          <div className="flex flex-col md:flex-row justify-between items-start gap-stack-lg max-w-7xl mx-auto">
-            <div className="max-w-sm">
+          <div className="max-w-7xl mx-auto">
+            <div>
               <h3 className="font-headline-md text-headline-md font-bold text-white mb-4">Abidal Akwa</h3>
-              <p className="font-body-md text-gray-400 mb-6">
-                A creator exploring tech and AI. Building digital experiences and sharing the journey.
-              </p>
               <div className="flex items-center gap-2 text-gray-400 font-body-md">
                 <span className="material-symbols-outlined text-[18px]">location_on</span>
                 South Jakarta • Available Worldwide
-              </div>
-            </div>
-            <div className="flex gap-16 flex-wrap">
-              <div>
-                <h4 className="font-button-text mb-6 text-white">Digital Products</h4>
-                <ul className="space-y-4 font-body-md text-gray-400">
-                  <li className=""><a className="hover:text-white transition-all duration-300 ease-out hover:-translate-y-0.5 inline-block" href="#products">Investment &amp; Financial Trackers</a></li>
-                  <li className=""><a className="hover:text-white transition-all duration-300 ease-out hover:-translate-y-0.5 inline-block" href="#products">AI Prompt &amp; Web Blueprints</a></li>
-                  <li className=""><a className="hover:text-white transition-all duration-300 ease-out hover:-translate-y-0.5 inline-block" href="#products">Statistical &amp; Data Worksheets</a></li>
-                </ul>
-              </div>
-              <div>
-                <h4 className="font-button-text mb-6 text-white">Quick Links</h4>
-                <ul className="space-y-4 font-body-md text-gray-400">
-                  <li className=""><a className="hover:text-white transition-all duration-300 ease-out hover:-translate-y-0.5 inline-block" href="#about">About</a></li>
-                  <li className=""><a className="hover:text-white transition-all duration-300 ease-out hover:-translate-y-0.5 inline-block" href="#skills">Skills</a></li>
-                  <li className=""><a className="hover:text-white transition-all duration-300 ease-out hover:-translate-y-0.5 inline-block" href="#work">Work</a></li>
-                  <li className=""><a className="hover:text-white transition-all duration-300 ease-out hover:-translate-y-0.5 inline-block" href="#products">Products</a></li>
-                </ul>
               </div>
             </div>
           </div>
