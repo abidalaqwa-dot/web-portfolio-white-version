@@ -45,6 +45,7 @@ export default function Portfolio() {
           <a className="text-on-surface-variant hover:text-white transition-all duration-300 ease-out hover:-translate-y-0.5 inline-block font-button-text" href="#about">About</a>
           <a className="text-on-surface-variant hover:text-white transition-all duration-300 ease-out hover:-translate-y-0.5 inline-block font-button-text" href="#skills">Skills</a>
           <a className="text-on-surface-variant hover:text-white transition-all duration-300 ease-out hover:-translate-y-0.5 inline-block font-button-text" href="#work">Work</a>
+          <a className="text-on-surface-variant hover:text-white transition-all duration-300 ease-out hover:-translate-y-0.5 inline-block font-button-text" href="#experience">Experience</a>
           <a className="text-on-surface-variant hover:text-white transition-all duration-300 ease-out hover:-translate-y-0.5 inline-block font-button-text" href="#products">Products</a>
           <a className="text-on-surface-variant hover:text-white transition-all duration-300 ease-out hover:-translate-y-0.5 inline-block font-button-text" href="#contact">Contact</a>
         </div>
@@ -215,28 +216,28 @@ export default function Portfolio() {
             {/* Right Column: Cards */}
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
               <ScrollReveal delay={100} className="h-full">
-                <div className="p-6 border border-gray-200 rounded-3xl bg-white/40 flex flex-col items-start justify-start h-full">
+                <div className="p-6 border border-gray-200 rounded-3xl bg-white/40 flex flex-col items-start justify-start h-full transition-all duration-300 ease-out hover:-translate-y-1 hover:shadow-lg hover:shadow-black/5">
                   <svg className="w-6 h-6 text-gray-700 mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M12 14l9-5-9-5-9 5 9 5z"></path><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z"></path><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M12 14l9-5-9-5-9 5 9 5zm0 0l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14zm-4 6v-7.5l4-2.222"></path></svg>
                   <h4 className="font-bold text-gray-900 mb-2">Education</h4>
                   <p className="text-sm text-gray-500">S1 Business, Universitas Prasetiya Mulya</p>
                 </div>
               </ScrollReveal>
               <ScrollReveal delay={200} className="h-full">
-                <div className="p-6 border border-gray-200 rounded-3xl bg-white/40 flex flex-col items-start justify-start h-full">
+                <div className="p-6 border border-gray-200 rounded-3xl bg-white/40 flex flex-col items-start justify-start h-full transition-all duration-300 ease-out hover:-translate-y-1 hover:shadow-lg hover:shadow-black/5">
                   <svg className="w-6 h-6 text-gray-700 mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"></path></svg>
                   <h4 className="font-bold text-gray-900 mb-2">Focus Area</h4>
                   <p className="text-sm text-gray-500">Business Strategy &amp; Investment Finance</p>
                 </div>
               </ScrollReveal>
               <ScrollReveal delay={300} className="h-full">
-                <div className="p-6 border border-gray-200 rounded-3xl bg-white/40 flex flex-col items-start justify-start h-full">
+                <div className="p-6 border border-gray-200 rounded-3xl bg-white/40 flex flex-col items-start justify-start h-full transition-all duration-300 ease-out hover:-translate-y-1 hover:shadow-lg hover:shadow-black/5">
                   <svg className="w-6 h-6 text-gray-700 mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
                   <h4 className="font-bold text-gray-900 mb-2">Technology</h4>
                   <p className="text-sm text-gray-500">AI Implementation &amp; Prompt Engineering</p>
                 </div>
               </ScrollReveal>
               <ScrollReveal delay={400} className="h-full">
-                <div className="p-6 border border-gray-200 rounded-3xl bg-white/40 flex flex-col items-start justify-start h-full">
+                <div className="p-6 border border-gray-200 rounded-3xl bg-white/40 flex flex-col items-start justify-start h-full transition-all duration-300 ease-out hover:-translate-y-1 hover:shadow-lg hover:shadow-black/5">
                   <svg className="w-6 h-6 text-gray-700 mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path></svg>
                   <h4 className="font-bold text-gray-900 mb-2">Methodology</h4>
                   <p className="text-sm text-gray-500">Statistical &amp; Financial Analysis</p>
@@ -257,55 +258,67 @@ export default function Portfolio() {
           </ScrollReveal>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             <ScrollReveal delay={0} className="h-full">
-              <div className="p-8 border border-gray-200 rounded-3xl bg-white/40 flex flex-col h-full">
-                <span className="text-xs text-gray-400 font-mono mb-4">01</span>
-                <h3 className="text-xl font-bold text-gray-900 mb-6">Finance &amp; Investment</h3>
-                <ul className="list-disc pl-5 space-y-3 text-sm text-gray-600 marker:text-gray-900">
-                  <li>Financial Accounting</li>
-                  <li>Technical Analysis</li>
-                  <li>Financial Modeling</li>
-                  <li>Asset &amp; Depreciation Analysis</li>
-                  <li>Cash Flow Evaluation</li>
-                </ul>
+              <div className="group relative overflow-hidden p-8 border border-gray-200 rounded-3xl bg-white/40 flex flex-col h-full transition-all duration-500 ease-out hover:-translate-y-1 hover:shadow-xl hover:shadow-black/5">
+                <div className="absolute -top-24 -right-24 w-72 h-72 bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-black/15 via-black/5 to-transparent opacity-0 transition-opacity duration-700 ease-in-out group-hover:opacity-100 pointer-events-none z-0"></div>
+                <div className="relative z-10 flex flex-col h-full">
+                  <span className="text-xs text-gray-400 font-mono mb-4">01</span>
+                  <h3 className="text-xl font-bold text-gray-900 mb-6">Finance &amp; Investment</h3>
+                  <ul className="list-disc pl-5 space-y-3 text-sm text-gray-600 marker:text-gray-900">
+                    <li>Financial Accounting</li>
+                    <li>Technical Analysis</li>
+                    <li>Financial Modeling</li>
+                    <li>Asset &amp; Depreciation Analysis</li>
+                    <li>Cash Flow Evaluation</li>
+                  </ul>
+                </div>
               </div>
             </ScrollReveal>
             <ScrollReveal delay={100} className="h-full">
-              <div className="p-8 border border-gray-200 rounded-3xl bg-white/40 flex flex-col h-full">
-                <span className="text-xs text-gray-400 font-mono mb-4">02</span>
-                <h3 className="text-xl font-bold text-gray-900 mb-6">Data &amp; Statistics</h3>
-                <ul className="list-disc pl-5 space-y-3 text-sm text-gray-600 marker:text-gray-900">
-                  <li>Statistical Analysis</li>
-                  <li>Hypothesis Testing &amp; ANOVA</li>
-                  <li>Data Interpretation</li>
-                  <li>Critical Thinking</li>
-                  <li>Analytical Structuring</li>
-                </ul>
+              <div className="group relative overflow-hidden p-8 border border-gray-200 rounded-3xl bg-white/40 flex flex-col h-full transition-all duration-500 ease-out hover:-translate-y-1 hover:shadow-xl hover:shadow-black/5">
+                <div className="absolute -top-24 -right-24 w-72 h-72 bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-black/15 via-black/5 to-transparent opacity-0 transition-opacity duration-700 ease-in-out group-hover:opacity-100 pointer-events-none z-0"></div>
+                <div className="relative z-10 flex flex-col h-full">
+                  <span className="text-xs text-gray-400 font-mono mb-4">02</span>
+                  <h3 className="text-xl font-bold text-gray-900 mb-6">Data &amp; Statistics</h3>
+                  <ul className="list-disc pl-5 space-y-3 text-sm text-gray-600 marker:text-gray-900">
+                    <li>Statistical Analysis</li>
+                    <li>Hypothesis Testing &amp; ANOVA</li>
+                    <li>Data Interpretation</li>
+                    <li>Critical Thinking</li>
+                    <li>Analytical Structuring</li>
+                  </ul>
+                </div>
               </div>
             </ScrollReveal>
             <ScrollReveal delay={200} className="h-full">
-              <div className="p-8 border border-gray-200 rounded-3xl bg-white/40 flex flex-col h-full">
-                <span className="text-xs text-gray-400 font-mono mb-4">03</span>
-                <h3 className="text-xl font-bold text-gray-900 mb-6">Technology &amp; AI</h3>
-                <ul className="list-disc pl-5 space-y-3 text-sm text-gray-600 marker:text-gray-900">
-                  <li>AI Tool Integration</li>
-                  <li>Rapid Web Prototyping (AI)</li>
-                  <li>UI/UX Prototyping (Canva)</li>
-                  <li>Logic Structuring</li>
-                  <li>Basic Web Architecture</li>
-                </ul>
+              <div className="group relative overflow-hidden p-8 border border-gray-200 rounded-3xl bg-white/40 flex flex-col h-full transition-all duration-500 ease-out hover:-translate-y-1 hover:shadow-xl hover:shadow-black/5">
+                <div className="absolute -top-24 -right-24 w-72 h-72 bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-black/15 via-black/5 to-transparent opacity-0 transition-opacity duration-700 ease-in-out group-hover:opacity-100 pointer-events-none z-0"></div>
+                <div className="relative z-10 flex flex-col h-full">
+                  <span className="text-xs text-gray-400 font-mono mb-4">03</span>
+                  <h3 className="text-xl font-bold text-gray-900 mb-6">Technology &amp; AI</h3>
+                  <ul className="list-disc pl-5 space-y-3 text-sm text-gray-600 marker:text-gray-900">
+                    <li>AI Tool Integration</li>
+                    <li>Rapid Web Prototyping (AI)</li>
+                    <li>UI/UX Prototyping (Canva)</li>
+                    <li>Logic Structuring</li>
+                    <li>Basic Web Architecture</li>
+                  </ul>
+                </div>
               </div>
             </ScrollReveal>
             <ScrollReveal delay={300} className="h-full">
-              <div className="p-8 border border-gray-200 rounded-3xl bg-white/40 flex flex-col h-full">
-                <span className="text-xs text-gray-400 font-mono mb-4">04</span>
-                <h3 className="text-xl font-bold text-gray-900 mb-6">Business &amp; Ops</h3>
-                <ul className="list-disc pl-5 space-y-3 text-sm text-gray-600 marker:text-gray-900">
-                  <li>Strategic Planning</li>
-                  <li>Business Development</li>
-                  <li>Time Management</li>
-                  <li>Professional Communication</li>
-                  <li>Presentation Crafting (PPT)</li>
-                </ul>
+              <div className="group relative overflow-hidden p-8 border border-gray-200 rounded-3xl bg-white/40 flex flex-col h-full transition-all duration-500 ease-out hover:-translate-y-1 hover:shadow-xl hover:shadow-black/5">
+                <div className="absolute -top-24 -right-24 w-72 h-72 bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-black/15 via-black/5 to-transparent opacity-0 transition-opacity duration-700 ease-in-out group-hover:opacity-100 pointer-events-none z-0"></div>
+                <div className="relative z-10 flex flex-col h-full">
+                  <span className="text-xs text-gray-400 font-mono mb-4">04</span>
+                  <h3 className="text-xl font-bold text-gray-900 mb-6">Business &amp; Ops</h3>
+                  <ul className="list-disc pl-5 space-y-3 text-sm text-gray-600 marker:text-gray-900">
+                    <li>Strategic Planning</li>
+                    <li>Business Development</li>
+                    <li>Time Management</li>
+                    <li>Professional Communication</li>
+                    <li>Presentation Crafting (PPT)</li>
+                  </ul>
+                </div>
               </div>
             </ScrollReveal>
           </div>
@@ -434,6 +447,59 @@ export default function Portfolio() {
             View All Projects
             <span className="material-symbols-outlined text-[16px]">arrow_outward</span>
           </a>
+        </div>
+      </section>
+      {/* Work History Section */}
+      <section className="light-section py-section-gap-mobile md:py-section-gap-desktop" id="experience" style={{ backgroundColor: "#F5F2E8" }}>
+        <div className="max-w-7xl mx-auto px-6 md:px-container-padding">
+          <ScrollReveal delay={0}>
+            <span className="font-label-caps text-on-surface-variant mb-4 block">(04) WORK HISTORY</span>
+            <h2 className="text-4xl md:text-6xl font-extrabold tracking-tight text-[#121317] mb-16">Experience.</h2>
+          </ScrollReveal>
+
+          {/* Timeline Container */}
+          <div className="relative border-l border-gray-300 ml-3 md:ml-4 pl-8 md:pl-10 space-y-14">
+            
+            {/* Item 1 */}
+            <ScrollReveal delay={100} className="relative">
+              {/* Dot */}
+              <div className="absolute -left-[37px] md:-left-[45px] top-2 w-2.5 h-2.5 rounded-full bg-gray-900 border-2 border-[#F5F2E8]" />
+              
+              <div>
+                <h3 className="text-xl md:text-2xl font-medium text-[#121317] flex flex-wrap items-baseline gap-x-2">
+                  <span>Founder</span>
+                  <span className="text-sm md:text-base font-normal text-gray-600">| AdPlay Media Indonesia | Full-time</span>
+                </h3>
+                <span className="font-mono text-xs md:text-sm text-gray-400 mt-1 block">Feb 2021 — Present</span>
+                <ul className="list-disc pl-5 mt-4 space-y-2 text-gray-800 leading-relaxed text-sm md:text-base marker:text-gray-800">
+                  <li>Modern production house producing TV Commercials and branded videos.</li>
+                  <li>Worked with big brands — over 150+ total client projects and counting.</li>
+                  <li>Specialized in Education and E-Learning Videos.</li>
+                  <li>Professional real estate listings tour, 360 videos, and showcase.</li>
+                </ul>
+              </div>
+            </ScrollReveal>
+
+            {/* Item 2 */}
+            <ScrollReveal delay={300} className="relative">
+              {/* Dot */}
+              <div className="absolute -left-[37px] md:-left-[45px] top-2 w-2.5 h-2.5 rounded-full bg-gray-300 border-2 border-[#F5F2E8]" />
+              
+              <div>
+                <h3 className="text-xl md:text-2xl font-medium text-[#121317] flex flex-wrap items-baseline gap-x-2">
+                  <span>Marketing Director</span>
+                  <span className="text-sm md:text-base font-normal text-gray-600">| Brix Performance | Full-time</span>
+                </h3>
+                <span className="font-mono text-xs md:text-sm text-gray-400 mt-1 block">Dec 2020 — Jul 2022</span>
+                <ul className="list-disc pl-5 mt-4 space-y-2 text-gray-800 leading-relaxed text-sm md:text-base marker:text-gray-800">
+                  <li>Built the company from scratch: logo, packaging design, social media, website, product photos, campaign videos, and guidelines for future employees.</li>
+                  <li>Drive sales growth from day 1 — BRIX Performance is a well-known brand in Indonesia&apos;s car community, used by several national racing teams at the Sentul International Circuit.</li>
+                  <li>BRIX has generated over Rp3 Billion in revenue.</li>
+                </ul>
+              </div>
+            </ScrollReveal>
+
+          </div>
         </div>
       </section>
       {/* Products / Digital Offerings (Dark Mode Transition) */}
